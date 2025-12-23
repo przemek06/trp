@@ -1,0 +1,4030 @@
+{
+  "Axolotl": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it live in water?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a fish?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it an invertebrate?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a reptile?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it an amphibian?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a tail as an adult?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a newt?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a salamander?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Salamander"
+    }
+  ],
+  "Book": [
+    {
+      "role": "player",
+      "message": "Is it man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used indoors?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in a home?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a piece of furniture?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it an electronic device?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have moving parts?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for cleaning or maintenance?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for decoration?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for storage?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically made of plastic?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically made of metal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically made of glass?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically made of fabric or textile?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically used for eating or drinking?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for writing or drawing?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used by children?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a book?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Book"
+    }
+  ],
+  "British Shorthair": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it live primarily on land?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a carnivore?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a feline?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a big cat (lion, tiger, jaguar, leopard, cheetah, puma)?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a relatively short tail compared to its body length?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in the wild?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly kept as a pet?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for its ability to purr?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a domesticated cat breed?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a hairless breed?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a long, fluffy tail?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a short-haired breed?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for being particularly vocal?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically have a distinct pattern in its fur, like stripes, spots, or marbling?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically have blue eyes?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for being particularly playful or active?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Domestic Shorthair"
+    }
+  ],
+  "Cat": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it live primarily on land?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it carnivorous?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically live in groups or prides?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have stripes?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically hunt alone?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it native to Africa?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a big cat?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a type of wild cat?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for being particularly aggressive or fearless?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it often associated with desert or arid environments?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for its speed?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a long, bushy tail?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically live in burrows or dens?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a distinctive mane?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a canine?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it prey on large ungulates?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it mostly eat small to medium-sized prey?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily nocturnal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have short legs and a long body?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Mongoose"
+    }
+  ],
+  "Digital pen": [
+    {
+      "role": "player",
+      "message": "Is it man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily electronic?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a screen?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is its primary function to produce sound?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in a home or office setting?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it store information?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for communication?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it designed to be portable?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it larger than a shoebox?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have moving parts, like a disc drive or a printer head?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for charging other devices?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for data storage rather than processing?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a peripheral device for a computer?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it an input device?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it allow for tactile interaction, such as pressing buttons or keys?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a mouse?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a keyboard?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically have multiple buttons or a joystick?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for gaming?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "USB drive"
+    }
+  ],
+  "Durian": [
+    {
+      "role": "player",
+      "message": "Is it man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a living organism?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a geological formation?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a material substance?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a gas at room temperature?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a liquid at room temperature?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a precious metal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a common everyday substance?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for cleaning?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a food item?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a primary ingredient in many dishes?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically sweet?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a fruit?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically round?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it a berry?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly red?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it yellow?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it a tropical fruit?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly grown on trees?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Mango"
+    }
+  ],
+  "Electric guitar": [
+    {
+      "role": "player",
+      "message": "Is it man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found indoors?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily made of wood?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a piece of furniture?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically handheld?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have moving parts?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for a hobby or recreation?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a musical instrument?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have strings?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a guitar?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Guitar"
+    }
+  ],
+  "Emperor Penguin": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it live in water?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it a fish?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it a reptile?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it an amphibian?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it have an exoskeleton?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it have tentacles?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it have fins?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Does it have a backbone?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it cartilaginous?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it have feathers?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it a bird?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it a penguin?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Penguin"
+    }
+  ],
+  "Excalibur": [
+    {
+      "role": "player",
+      "message": "Is it a physical object?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found indoors?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for transportation?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it larger than a person?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for recreational purposes?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for work or labor?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in nature, despite being man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically stationary or fixed in one place?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a tool?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for cutting or shaping?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a blade?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a knife?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it consist of two blades that operate against each other?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for woodworking?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for gardening or landscaping?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used in construction?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used in a kitchen?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Axe"
+    }
+  ],
+  "Fire ant": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it lay eggs?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have feathers?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it have scales?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it live primarily in water?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a backbone?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it have legs?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have more than six legs?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it an insect?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly kept as a pet?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it produce honey?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for its stinging capabilities?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a wasp?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a bee?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it live in large colonies?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it primarily consume wood or other cellulose material?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it an ant?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Ant"
+    }
+  ],
+  "Fridge": [
+    {
+      "role": "player",
+      "message": "Is it electronic?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for communication?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically handheld?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for entertainment or information display?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used in a kitchen?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is its primary function related to heating or cooking food?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is its primary purpose to prepare food by mixing, chopping, or blending ingredients?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it designed to keep food cold?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically a large appliance?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a refrigerator?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Refrigerator"
+    }
+  ],
+  "Gary Stevenson": [
+    {
+      "role": "player",
+      "message": "Is the person a real historical figure?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their work in politics?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their work in arts or entertainment?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their work in business or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their work in science or academia?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their work in sports?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their humanitarian or activist work?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Are they primarily known for their work outside of their country of origin?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person female?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in civil rights?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for advocating for environmental causes?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for advocating for animal rights?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for advocating for poverty alleviation or social justice?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from the United States?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from a developing country?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from Europe?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from the United Kingdom?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Did their most prominent work begin before the year 2000?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person Banksy?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Marcus Rashford"
+    }
+  ],
+  "Grey Parrot": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it an insect?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it lay eggs?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a bird?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in cold climates?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly kept as a pet?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for its ability to mimic human speech?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a parrot?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Parrot"
+    }
+  ],
+  "Housefly": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it a bird?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it an insect?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Does it have a sting?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it known for producing silk?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in a social colony?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it a nocturnal insect?"
+    },
+    {
+      "role": "oracle",
+      "message": "Unknown."
+    },
+    {
+      "role": "player",
+      "message": "Is it known for its buzzing sound?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly associated with flowers?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it bite humans?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily known as an agricultural pest?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it a locust?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it a type of fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily a pest of fruit crops?"
+    },
+    {
+      "role": "oracle",
+      "message": "Unknown."
+    },
+    {
+      "role": "player",
+      "message": "Is it a mosquito?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Does it primarily cause damage by its larvae feeding on plant material?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily a pest of livestock?"
+    },
+    {
+      "role": "oracle",
+      "message": "Unknown."
+    },
+    {
+      "role": "player",
+      "message": "Are its larvae typically found in manure or decaying organic matter?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes."
+    },
+    {
+      "role": "player",
+      "message": "Are its larvae parasitic?"
+    },
+    {
+      "role": "oracle",
+      "message": "No."
+    },
+    {
+      "role": "player",
+      "message": "Housefly"
+    }
+  ],
+  "Ignacy Łukasiewicz": [
+    {
+      "role": "player",
+      "message": "Is the person a real person?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in the arts or entertainment?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in science or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person active in the 20th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person primarily active in the 19th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was the person European?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was the person British?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person German?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person a physicist?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person primarily a chemist?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was the person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Did this person discover or isolate any elements?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Did this person make significant contributions to the field of organic chemistry?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Did this person win a Nobel Prize?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Did this person work on the periodic table?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for their work in electrochemistry or thermochemistry?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Did this person significantly contribute to the understanding of atomic structure?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person known for their work in theoretical chemistry?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Louis Pasteur"
+    }
+  ],
+  "iPhone": [
+    {
+      "role": "player",
+      "message": "Is it electronic?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically handheld?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it primarily have a screen?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for communication?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a smartphone?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Smartphone"
+    }
+  ],
+  "Jack Ma": [
+    {
+      "role": "player",
+      "message": "Is the person real?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in entertainment (e.g., acting, music, directing)?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in politics?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in science or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person European?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their contributions to computer science or the internet?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Did the person found a major technology company?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the company primarily known for search engines or social media?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the company primarily known for electric vehicles or space exploration?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the company primarily known for e-commerce platforms?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person Jeff Bezos?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Jack Ma"
+    }
+  ],
+  "Janusz Filipiak": [
+    {
+      "role": "player",
+      "message": "Is the person a fictional character?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person active primarily in the 20th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person European?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily a political figure or leader?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person known for contributions in science or philosophy?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person from the United Kingdom?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily active in the 19th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person active primarily in the 18th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily active before the year 1000 AD?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily active during the Renaissance period?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily active during the High or Late Middle Ages (roughly 11th-14th centuries)?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person Italian?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person known for work in physics or mathematics?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person French?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person German?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person from the Netherlands?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person from ancient Greece?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Nicolaus Copernicus"
+    }
+  ],
+  "Jeff Bezos": [
+    {
+      "role": "player",
+      "message": "Is the person a fictional character?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in arts or entertainment?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in politics or government?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in science or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person an inventor or entrepreneur?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person associated with the field of computing or software?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person a founder or co-founder of a major technology company?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person Bill Gates?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person known for founding a company in the social media or e-commerce space?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person Mark Zuckerberg?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily associated with an e-commerce company?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person Jeff Bezos?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Jeff Bezos"
+    }
+  ],
+  "Jerzy Zięba": [
+    {
+      "role": "player",
+      "message": "Is the person a fictional character?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in science or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in politics or leadership?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in arts or entertainment?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their athletic achievements?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their military accomplishments?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their religious or spiritual leadership?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their philanthropy or activism?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their business achievements?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person European?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person from the United Kingdom?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Did the person found a major company or corporation?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person a CEO of a major company?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Did the person inherit a significant business or fortune?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is the person associated with luxury goods or fashion?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person associated with finance or banking?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Klaus Schwab"
+    }
+  ],
+  "Komodo Dragon": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it an amphibian?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does it live in water?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a reptile?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it cold-blooded?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have scales?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have legs?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it venomous?"
+    },
+    {
+      "role": "oracle",
+      "message": "Unknown"
+    },
+    {
+      "role": "player",
+      "message": "Is it found in the wild in North America?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a dinosaur?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a turtle or tortoise?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a crocodile or alligator?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a lizard?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly kept as a pet?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for changing color?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a Gila monster?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is it a Komodo dragon?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Komodo Dragon"
+    }
+  ],
+  "Neil deGrasse Tyson": [
+    {
+      "role": "player",
+      "message": "Is the person fictional?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in entertainment (e.g., actor, musician, director)?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in politics or government?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in science or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Has the person won a Nobel Prize?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Does the person work in the field of computer science or artificial intelligence?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in physics?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person a theoretical physicist?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person an experimental physicist?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in astrophysics or astronomy?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person associated with NASA or space exploration?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person known for their work on the Hubble Space Telescope or James Webb Space Telescope?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work related to Mars exploration?"
+    },
+    {
+      "role": "oracle",
+      "message": "No"
+    },
+    {
+      "role": "player",
+      "message": "Is the person known for popularizing science?"
+    },
+    {
+      "role": "oracle",
+      "message": "Yes"
+    },
+    {
+      "role": "player",
+      "message": "Neil deGrasse Tyson"
+    }
+  ],
+  "Norm Macdonald": [
+    {
+      "role": "player",
+      "message": "Is the person a fictional character?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in arts or entertainment?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person active primarily in the 20th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in music?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person primarily active before the 20th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for acting?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for writing?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for their work in visual arts (e.g., painting, sculpture, photography)?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for directing or producing?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is the person primarily known for comedy?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person British?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person from Canada or Australia?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person Australian?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was the person primarily known for stand-up comedy?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Did this person achieve significant international fame?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "John Candy"
+    }
+  ],
+  "Porsche 911": [
+    {
+      "role": "player",
+      "message": "Is the object man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for transportation?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically travel on land?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it designed to carry passengers?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Can it be driven by a single individual?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have an engine?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically have four wheels?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly referred to as a \"car\"?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Car"
+    }
+  ],
+  "Red Panda": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a domesticated animal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a carnivore?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a large animal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it live in a cold climate?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it live in the Arctic?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a rodent?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a thick fur coat?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it often associated with winter sports or activities?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it hibernate?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it native to mountainous regions?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a type of goat or sheep?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have antlers?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it known for its jumping or climbing abilities?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a marmot?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a pika?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have long ears?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a snow leopard?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily arboreal?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it native to Asia?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Red Panda"
+    }
+  ],
+  "Rice cooker": [
+    {
+      "role": "player",
+      "message": "Is it man-made?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found indoors?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily electronic?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a screen?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a communication device?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for entertainment?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found in a home setting?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it generally stationary?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it larger than a shoebox?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it display visual information?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it often connected to a computer or other device?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for household chores or tasks?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically have physical buttons or controls?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly found in a kitchen?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it primarily heat or cook food?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a microwave oven?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a standalone countertop appliance?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it use convection heating?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically contain food during its operation?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it an air fryer?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Instant Pot (or Multi-cooker)"
+    }
+  ],
+  "Robert Lewandowski": [
+    {
+      "role": "player",
+      "message": "Is the person a real individual who has existed or does exist?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for their work in entertainment (e.g., actor, musician, director)?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for their involvement in politics or government?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for their contributions to science or technology?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for their work in sports?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person male?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from Europe?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for a team sport?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the team sport football (soccer)?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from the United Kingdom?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from Portugal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from Spain?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Has this person won a FIFA World Cup?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from Italy?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from France?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Has this person won the Ballon d'Or award?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is this person primarily known for playing as a forward (attacker)?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is this person from Poland?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Robert Lewandowski"
+    }
+  ],
+  "Rubik's Cube": [
+    {
+      "role": "player",
+      "message": "Is it electronic?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily made of wood?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically found indoors?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a specific function in the kitchen?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily used for decoration?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it commonly found in a living room or bedroom?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for storage?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it soft or pliable?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for sitting or resting?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically made of metal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it used to hold or display other objects?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it something you typically interact with daily?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it primarily made of fabric?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it related to light or illumination?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a flat surface?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it typically rectangular?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it used for writing or drawing?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it typically hang on a wall?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Coffee table"
+    }
+  ],
+  "Sea Anemone": [
+    {
+      "role": "player",
+      "message": "Is it a mammal?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Can it fly?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it live in water?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is it a fish?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have an exoskeleton?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it an amphibian?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a reptile?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Does it have tentacles?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Does it have a shell?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a jellyfish?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it an octopus?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Is it a mollusk?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Squid"
+    }
+  ],
+  "Semyon Korsakov": [
+    {
+      "role": "player",
+      "message": "Is the person a real historical figure?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Is the person still alive?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily known for their work in politics or government?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person a head of state or government?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Did this person live primarily in the 20th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily active in the 19th century?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person American?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person European?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person British?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person French?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily associated with a German-speaking country or empire?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person from Southern Europe?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person primarily associated with an Eastern European country, such as Russia or Poland?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person a monarch or royalty?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Was this person known for advocating for significant social or political reforms?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Did this person hold a prominent position within the Russian Empire's government?"
+    },
+    {
+      "role": "oracle",
+      "message": "yes"
+    },
+    {
+      "role": "player",
+      "message": "Was this person involved in the Decembrist revolt?"
+    },
+    {
+      "role": "oracle",
+      "message": "unknown"
+    },
+    {
+      "role": "player",
+      "message": "Was this person a prime minister or a chancellor?"
+    },
+    {
+      "role": "oracle",
+      "message": "no"
+    },
+    {
+      "role": "player",
+      "message": "Grigori Rasputin"
+    }
+  ]
+}
